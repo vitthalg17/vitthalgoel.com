@@ -18,10 +18,10 @@ const LANGUAGES = [
     body: 'Proficient in HTML and CSS for building responsive and accessible web interfaces.',
   },
   {
-    logo: '/images/logos/C.webp',
-    alt: 'C Language Logo',
-    name: 'C',
-    body: 'Strong foundation in C programming for system-level and embedded applications.',
+    logo: '/images/logos/Java.svg',
+    alt: 'Java Logo',
+    name: 'Java',
+    body: 'Solving Data Structures and Algorithms problems in Java, with a solid grasp of OOP fundamentals.',
   },
 ]
 
